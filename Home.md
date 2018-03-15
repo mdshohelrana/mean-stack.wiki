@@ -1,1 +1,1 @@
-Welcome to the full-stack-angular2-nodejs-mongodb wiki!
+Welcome to the MEAN stack Mongoose, Express, Angular5, Node wiki!
